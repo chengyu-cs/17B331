@@ -4,11 +4,13 @@
 
 文件 | 内容
 ---|---
-style_guide.md | 分语域文风指南：主号/小号/跨平台 caption/B站口语/演唱会 talking，五套语域怎么说话，全量化
-style_stats_v3.md | 风格统计的口径和数字
+style_guide.md | 分语域文风指南：主号/小号/跨平台 caption/B站口语/演唱会 talking 五套语域怎么说话，全量化；v0.2 增称呼系统与情绪表达指纹
+style_stats_v3.md | 风格统计 v3 的口径和数字（第一版内部池口径，保留）
+style_stats_v4.md | **风格统计 v4（2026-12，35,386 新口径）**：六组重算+keyness 特征词+口头禅 n-gram+Burrows Delta 年度演化+时间线四曲线
+personality_profile.md | **人格画像（2026-12 新增）**：十二维度，每维度一串带 corpus id 的原话证据+量化侧写
 style_labels.jsonl | 26,062 条逐条风格标注（年代/句长档/人称/隐喻域/修辞动作/emoji/感叹号），按 id 和主池关联
 evidence_pool_curated.jsonl | 1,679 条精选证据，全部是她本人公开发言，带原始链接
-exemplars.md | 场景样例：舞台开场、日常、演唱会这些场景的高置信片段，每条带 corpus id
+exemplars.md | 场景样例：舞台开场、日常、演唱会、吃货名场面（35 盘肉三段时间线）这些场景的高置信片段，每条带 corpus id
 
 两个注意：
 
