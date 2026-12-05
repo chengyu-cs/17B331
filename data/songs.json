@@ -1,10 +1,10 @@
 {
  "_meta": {
-  "说明": "黄霄雲作品元数据（201 条）：类型/日期/词曲编曲署名/她本人创作标记/来源。不含歌词原文。",
+  "说明": "黄霄雲作品元数据（277 条）：类型/日期/词曲编曲署名/她本人创作标记/来源。不含歌词原文。",
   "来源优先级": "corpus_weibo（她本人微博官宣，可在 data/ 主池回查原文） > 平台专辑页 > 百科类",
   "置信度口径": "高=多源一致或本人官宣；中=单平台；低=待核（粉丝梳理/百科引文）",
   "勘误": "出道为 2015-07 好声音第四季（2014 为附中获奖年）；《三分钟艺术家》为付思超作品非她原唱；《星辰大海2.0》无独立发行（建党百年版/巡演新编版单列）。",
-  "generated": "2026-10-24 v2",
+  "generated": "2026-11-29（⑤厦门批补《十万飞花》）",
   "v2说明": "87 条补丁合并：57 条补署名/日期/时长/官方简介，30 条修正（含署名纠错），没语季节五首作曲确认为黄霄雲本人（觉醒时代词曲全包）。"
  },
  "entries": [
@@ -5377,7 +5377,7 @@
    "type": "单曲",
    "album": "",
    "ost_for": "",
-   "date": "待补",
+   "date": "未知",
    "lyricist": "待补",
    "composer": "待补",
    "arranger": "待补",
@@ -5400,7 +5400,7 @@
    "type": "翻唱（舞台，待核）",
    "album": "",
    "ost_for": "舞台翻唱（原唱：温奕心）",
-   "date": "待补",
+   "date": "未知",
    "lyricist": "",
    "composer": "",
    "arranger": "",
@@ -5428,7 +5428,7 @@
    "type": "单曲（待核）",
    "album": "",
    "ost_for": "王者荣耀共创之夜曲目音源版",
-   "date": "待补",
+   "date": "未知",
    "lyricist": "待补",
    "composer": "待补",
    "arranger": "待补",
@@ -5451,7 +5451,7 @@
    "type": "舞台曲/演出曲",
    "album": "",
    "ost_for": "中央音乐学院『5.23』艺术节闭幕式音乐会（央音交响乐版）",
-   "date": "待补",
+   "date": "未知",
    "lyricist": "",
    "composer": "",
    "arranger": "",
@@ -5479,7 +5479,7 @@
    "type": "单曲（家乡题材，待核）",
    "album": "",
    "ost_for": "",
-   "date": "待补",
+   "date": "未知",
    "lyricist": "待补",
    "composer": "待补",
    "arranger": "待补",
@@ -5502,7 +5502,7 @@
    "type": "OST（待核）",
    "album": "",
    "ost_for": "粉丝梳理：古偶仙侠OST",
-   "date": "待补",
+   "date": "2025",
    "lyricist": "待补",
    "composer": "待补",
    "arranger": "待补",
@@ -5530,7 +5530,7 @@
    "type": "OST（待核）",
    "album": "",
    "ost_for": "粉丝梳理：古偶仙侠OST",
-   "date": "待补",
+   "date": "未知",
    "lyricist": "待补",
    "composer": "待补",
    "arranger": "待补",
@@ -5559,7 +5559,7 @@
    "type": "OST（待核）",
    "album": "",
    "ost_for": "粉丝梳理：古偶仙侠OST",
-   "date": "待补",
+   "date": "未知",
    "lyricist": "待补",
    "composer": "待补",
    "arranger": "待补",
@@ -5599,7 +5599,7 @@
    "type": "OST/翻唱（待核）",
    "album": "",
    "ost_for": "粉丝梳理（原唱：吴雨霏，或为其翻唱/再演绎版）",
-   "date": "待补",
+   "date": "2024",
    "lyricist": "",
    "composer": "",
    "arranger": "",
@@ -5633,7 +5633,7 @@
    "type": "游戏曲（待核）",
    "album": "",
    "ost_for": "游戏相关曲（粉丝梳理，疑为《逆水寒》相关）",
-   "date": "待补",
+   "date": "未知",
    "lyricist": "待补",
    "composer": "待补",
    "arrangler": "待补",
@@ -5656,7 +5656,7 @@
    "type": "单曲",
    "album": "",
    "ost_for": "",
-   "date": "待补",
+   "date": "2022",
    "lyricist": "待补",
    "composer": "待补",
    "arranger": "待补",
@@ -5679,7 +5679,7 @@
    "type": "OST（待核）",
    "album": "",
    "ost_for": "粉丝梳理：正剧OST",
-   "date": "待补",
+   "date": "未知",
    "lyricist": "待补",
    "composer": "待补",
    "arranger": "待补",
@@ -5708,7 +5708,7 @@
    "type": "单曲（待核）",
    "album": "",
    "ost_for": "",
-   "date": "待补",
+   "date": "未知",
    "lyricist": "待补",
    "composer": "待补",
    "arranger": "待补",
@@ -5731,7 +5731,7 @@
    "type": "游戏曲（待核）",
    "album": "",
    "ost_for": "游戏相关曲（粉丝梳理：游戏曲）",
-   "date": "待补",
+   "date": "2023",
    "lyricist": "待补",
    "composer": "待补",
    "arranger": "待补",
@@ -5759,7 +5759,7 @@
    "type": "游戏/舞台曲（待核）",
    "album": "",
    "ost_for": "粉丝梳理：游戏曲",
-   "date": "待补",
+   "date": "2023-06",
    "lyricist": "待补",
    "composer": "待补",
    "arranger": "待补",
@@ -5782,7 +5782,7 @@
    "type": "OST（待核）",
    "album": "",
    "ost_for": "粉丝梳理：古偶仙侠OST",
-   "date": "待补",
+   "date": "2025",
    "lyricist": "待补",
    "composer": "待补",
    "arranger": "待补",
@@ -5805,6 +5805,1596 @@
      "url": "https://m.weibo.cn/status/5204210945888857"
     }
    ]
+  },
+  {
+   "title": "1357 我的节拍",
+   "type": "品牌主题曲（单曲）",
+   "album": "",
+   "ost_for": "广汽埃安Ray7上市主题曲（与埃安AION共创，Ray Now逐光启程发布会首唱）",
+   "date": "2026-11-12",
+   "lyricist": "待补",
+   "composer": "待补",
+   "arranger": "待补",
+   "producer": "待补",
+   "her_composition": false,
+   "platform_urls": [
+    "https://y.qq.com/n/ryqq_v2/songDetail/（链接待补）"
+   ],
+   "source_urls": [
+    "https://www.sina.cn/news/detail/5364523326506640.html",
+    "https://www.sina.cn/news/detail/5364524848778910.html"
+   ],
+   "confidence": "高",
+   "note": "词曲credits官方未公布（QQ音乐页待查证后补）；她自述『第一次给汽车写歌』；1357=一周四种情绪节拍+大七和弦do-mi-sol-si",
+   "sources": [
+    {
+     "kind": "bili_fan",
+     "id": "BV1s3WR6oEaM",
+     "date": "2026-11-12"
+    },
+    {
+     "kind": "platform_or_web",
+     "url": "https://www.sina.cn/news/detail/5364523326506640.html"
+    }
+   ],
+   "intro": "与广汽埃安Ray7共创的主题曲，2026-11-12上市发布会全球首唱，同日上线QQ音乐/酷狗/酷我。她以『Ray7逐光首席星推官』身份首次为汽车品牌写歌，全新风格：1357既是周一/三/五/日四种一周情绪节拍，也是大七和弦do-mi-sol-si四个音符。"
+  },
+  {
+   "title": "爱谈不谈",
+   "type": "原创专辑单曲（二专）",
+   "album": "第二张原创专辑（单曲先行）",
+   "ost_for": "",
+   "date": "2026-11-13",
+   "lyricist": "郑志焕/陈璇/林俊彤/炎延@金蜗牛lrc",
+   "composer": "黄霄雲",
+   "arranger": "马克",
+   "producer": "马克",
+   "her_composition": true,
+   "platform_urls": [
+    "https://y.qq.com/n/ryqq_v2/songDetail/741557497"
+   ],
+   "source_urls": [
+    "https://www.kuwo.cn/play_detail/668263403",
+    "https://weibo.com/2/detail/5364580936321844"
+   ],
+   "confidence": "高",
+   "note": "2026-11-13 00:00 全球上线（QQ/网易云/酷狗/酷我/咪咕/华为）；她本人作曲+和声编写+配唱制作人+母带处理制作人；环球音乐出品，OP/SP 回音如果；乐队：吉他张楚弦/贝斯孟凡荻（与巡演乐队老师同名）",
+   "sources": [
+    {
+     "kind": "platform_or_web",
+     "url": "https://www.kuwo.cn/play_detail/668263403"
+    },
+    {
+     "kind": "platform_or_web",
+     "url": "https://y.qq.com/n/ryqq_v2/songDetail/741557497"
+    },
+    {
+     "kind": "corpus_weibo",
+     "id": "weibo-5364580936321844",
+     "date": "2026-11-13"
+    }
+   ],
+   "intro": "二专全新单曲，2026-11-13 零点全球上线。她自己作曲的悸动恋曲：轻快灵动旋律+丝滑转音，唱心动拉扯与试探周旋——棋逢对手的暧昧博弈。开篇『远远照面 心像触了电，这暧昧感觉 有点危险』。马克制作，环球音乐出品。"
+  },
+  {
+   "title": "十万飞花",
+   "type": "影视OST宿命曲（单曲）",
+   "album": "",
+   "ost_for": "电视剧《十万狂花入梦来》宿命曲",
+   "date": "2026-11-17",
+   "lyricist": "待补",
+   "composer": "待补",
+   "arranger": "待补",
+   "producer": "待补",
+   "her_composition": false,
+   "platform_urls": [],
+   "source_urls": [
+    "https://baike.baidu.com/item/十万飞花/69703756"
+   ],
+   "confidence": "高",
+   "note": "词曲 credits 待补；该剧 OST 另有周深主题曲/丁当《一世》等六首",
+   "sources": [
+    {
+     "kind": "platform_or_web",
+     "url": "https://baike.baidu.com/item/十万飞花/69703756"
+    },
+    {
+     "kind": "douyin",
+     "date": "2026-11-17"
+    }
+   ],
+   "intro": "电视剧《十万狂花入梦来》宿命曲，2026-11-17 全网上线。『飞花有尽，情诺无期。』"
+  },
+  {
+   "title": "EXO相爱吧",
+   "type": "-",
+   "album": "",
+   "date": "2013-08-25",
+   "lyricist": "小钰/醒子",
+   "composer": "黄霄雲",
+   "arranger": "",
+   "her_composition": true,
+   "platform_urls": [],
+   "source_urls": [],
+   "confidence": "中（粉丝考古站整理，未逐条联网核证）",
+   "note": "原唱:黄霄雲；唱片公司:；；[音源] https://www.bilibili.com/video/BV1F",
+   "sources": [
+    {
+     "kind": "fansite",
+     "sheet": "01_歌曲"
+    }
+   ],
+   "intro": ""
+  },
+  {
+   "title": "Passing Love",
+   "type": "-",
+   "album": "",
+   "date": "2014-03-26",
+   "lyricist": "柠檬",
+   "composer": "黄霄雲",
+   "arranger": "",
+   "her_composition": true,
+   "platform_urls": [],
+   "source_urls": [],
+   "confidence": "中（粉丝考古站整理，未逐条联网核证）",
+   "note": "原唱:黄霄雲/丹丹/傻雪；唱片公司:；金珉锡生日应援曲；[音源] https://www.bilibili.com/video/BV1F",
+   "sources": [
+    {
+     "kind": "fansite",
+     "sheet": "01_歌曲"
+    }
+   ],
+   "intro": "金珉锡生日应援曲"
+  },
+  {
+   "title": "青叹",
+   "type": "-",
+   "album": "",
+   "date": "2014-05-17",
+   "lyricist": "旧执人",
+   "composer": "执迷",
+   "arranger": "",
+   "her_composition": false,
+   "platform_urls": [],
+   "source_urls": [],
+   "confidence": "中（粉丝考古站整理，未逐条联网核证）",
+   "note": "原唱:黄霄雲；唱片公司:；朴灿烈&边伯贤同人文《火光》授权OST金钟仁角色歌；[音源] https://www.bilibili.com/video/BV1F",
+   "sources": [
+    {
+     "kind": "fansite",
+     "sheet": "01_歌曲"
+    }
+   ],
+   "intro": "朴灿烈&边伯贤同人文《火光》授权OST金钟仁角色歌"
+  },
+  {
+   "title": "Blue Sunshine",
+   "type": "-",
+   "album": "",
+   "date": "2014-08-29",
+   "lyricist": "米果",
+   "composer": "黄霄雲",
+   "arranger": "黄霄雲",
+   "her_composition": true,
+   "platform_urls": [],
+   "source_urls": [],
+   "confidence": "中（粉丝考古站整理，未逐条联网核证）",
+   "note": "原唱:黄霄雲；唱片公司:；张杰应援曲；[音源] https://www.bilibili.com/video/BV1F",
+   "sources": [
+    {
+     "kind": "fansite",
+     "sheet": "01_歌曲"
+    }
+   ],
+   "intro": "张杰应援曲"
+  },
+  {
+   "title": "时间旅行",
+   "type": "-",
+   "album": "",
+   "date": "2014-09-09",
+   "lyricist": "年糕/米果",
+   "composer": "丹丹",
+   "arranger": "MILIYA SHOTA",
+   "her_composition": false,
+   "platform_urls": [],
+   "source_urls": [],
+   "confidence": "中（粉丝考古站整理，未逐条联网核证）",
+   "note": "原唱:黄霄雲 (等)；唱片公司:；T.N.P Exoplanet音乐站开站200日；[音源] https://www.bilibili.com/video/BV1F",
+   "sources": [
+    {
+     "kind": "fansite",
+     "sheet": "01_歌曲"
+    }
+   ],
+   "intro": "T.N.P Exoplanet音乐站开站200日"
+  },
+  {
+   "title": "Bright Stars",
+   "type": "-",
+   "album": "",
+   "date": "2014-10-06",
+   "lyricist": "射射",
+   "composer": "黄霄雲",
+   "arranger": "",
+   "her_composition": true,
+   "platform_urls": [],
+   "source_urls": [],
+   "confidence": "中（粉丝考古站整理，未逐条联网核证）",
+   "note": "原唱:黄霄雲/丹丹；唱片公司:；张艺兴生日应援曲；[音源] https://www.bilibili.com/video/BV1F",
+   "sources": [
+    {
+     "kind": "fansite",
+     "sheet": "01_歌曲"
+    }
+   ],
+   "intro": "张艺兴生日应援曲"
+  },
+  {
+   "title": "蜉蝣",
+   "type": "-",
+   "album": "",
+   "date": "2014-12-06",
+   "lyricist": "米果",
+   "composer": "丹丹",
+   "arranger": "",
+   "her_composition": false,
+   "platform_urls": [],
+   "source_urls": [],
+   "confidence": "中（粉丝考古站整理，未逐条联网核证）",
+   "note": "原唱:丹丹/傻雪/黄霄雲/正花；唱片公司:；EXO同人文《剧中剧》授权OST；[音源] https://www.bilibili.com/video/BV1F",
+   "sources": [
+    {
+     "kind": "fansite",
+     "sheet": "01_歌曲"
+    }
+   ],
+   "intro": "EXO同人文《剧中剧》授权OST"
+  },
+  {
+   "title": "沦陷",
+   "type": "-",
+   "album": "",
+   "date": "2015-02-17",
+   "lyricist": "SEVEN",
+   "composer": "",
+   "arranger": "",
+   "her_composition": false,
+   "platform_urls": [],
+   "source_urls": [],
+   "confidence": "中（粉丝考古站整理，未逐条联网核证）",
+   "note": "原唱:黄霄雲；唱片公司:；边伯贤应援曲；[音源] https://www.bilibili.com/video/BV1F",
+   "sources": [
+    {
+     "kind": "fansite",
+     "sheet": "01_歌曲"
+    }
+   ],
+   "intro": "边伯贤应援曲"
+  },
+  {
+   "title": "普通角色",
+   "type": "-",
+   "album": "",
+   "date": "2015-03-XX",
+   "lyricist": "孙斌",
+   "composer": "孙斌",
+   "arranger": "江潮",
+   "her_composition": false,
+   "platform_urls": [],
+   "source_urls": [],
+   "confidence": "中（粉丝考古站整理，未逐条联网核证）",
+   "note": "原唱:黄霄雲/孙斌；唱片公司:；；[音源] https://www.bilibili.com/video/BV1F",
+   "sources": [
+    {
+     "kind": "fansite",
+     "sheet": "01_歌曲"
+    }
+   ],
+   "intro": ""
+  },
+  {
+   "title": "HOPE",
+   "type": "-",
+   "album": "",
+   "date": "2015-04-07",
+   "lyricist": "米果",
+   "composer": "黄霄雲",
+   "arranger": "黄霄雲",
+   "her_composition": true,
+   "platform_urls": [],
+   "source_urls": [],
+   "confidence": "中（粉丝考古站整理，未逐条联网核证）",
+   "note": "原唱:丹丹/黄霄雲/四喜/哥哥；唱片公司:；EXO出道三周年应援曲；[音源] https://www.bilibili.com/video/BV1F",
+   "sources": [
+    {
+     "kind": "fansite",
+     "sheet": "01_歌曲"
+    }
+   ],
+   "intro": "EXO出道三周年应援曲"
+  },
+  {
+   "title": "涟漪",
+   "type": "-",
+   "album": "",
+   "date": "2015-04-19",
+   "lyricist": "米果",
+   "composer": "奥华子",
+   "arranger": "",
+   "her_composition": false,
+   "platform_urls": [],
+   "source_urls": [],
+   "confidence": "中（粉丝考古站整理，未逐条联网核证）",
+   "note": "原唱:黄霄雲/四喜；唱片公司:；EXO同人文《D.A明星之-没人品和死人妖》授权OST；[音源\n原曲为奥华子的《初恋》] https://www.bilibili.co",
+   "sources": [
+    {
+     "kind": "fansite",
+     "sheet": "01_歌曲"
+    }
+   ],
+   "intro": "EXO同人文《D.A明星之-没人品和死人妖》授权OST"
+  },
+  {
+   "title": "画出爱的色彩",
+   "type": "-",
+   "album": "",
+   "date": "2016-10-11",
+   "lyricist": "",
+   "composer": "",
+   "arranger": "",
+   "her_composition": false,
+   "platform_urls": [],
+   "source_urls": [],
+   "confidence": "中（粉丝考古站整理，未逐条联网核证）",
+   "note": "原唱:黄霄雲/Kaifu；唱片公司:",
+   "sources": [
+    {
+     "kind": "fansite",
+     "sheet": "01_歌曲"
+    }
+   ],
+   "intro": ""
+  },
+  {
+   "title": "双子星",
+   "type": "-",
+   "album": "",
+   "date": "2016-10-15",
+   "lyricist": "小西柚",
+   "composer": "黄霄雲",
+   "arranger": "",
+   "her_composition": true,
+   "platform_urls": [],
+   "source_urls": [],
+   "confidence": "中（粉丝考古站整理，未逐条联网核证）",
+   "note": "原唱:黄霄雲；唱片公司:；金钟仁&边伯贤同人文《天堂法则》独家OST；[音源\n伴奏引用生物股长的《樱花》] https://www.bilibili.",
+   "sources": [
+    {
+     "kind": "fansite",
+     "sheet": "01_歌曲"
+    }
+   ],
+   "intro": "金钟仁&边伯贤同人文《天堂法则》独家OST"
+  },
+  {
+   "title": "囚人于心",
+   "type": "-",
+   "album": "",
+   "date": "2016-10-30",
+   "lyricist": "最北海未眠",
+   "composer": "",
+   "arranger": "",
+   "her_composition": false,
+   "platform_urls": [],
+   "source_urls": [],
+   "confidence": "中（粉丝考古站整理，未逐条联网核证）",
+   "note": "原唱:黄霄雲；唱片公司:；朴灿烈&边伯贤同人文《药方》OST；[音源] https://www.bilibili.com/video/BV1F",
+   "sources": [
+    {
+     "kind": "fansite",
+     "sheet": "01_歌曲"
+    }
+   ],
+   "intro": "朴灿烈&边伯贤同人文《药方》OST"
+  },
+  {
+   "title": "未来·未来",
+   "type": "单曲",
+   "album": "",
+   "date": "2018-04-08",
+   "lyricist": "洛殃",
+   "composer": "",
+   "arranger": "",
+   "her_composition": false,
+   "platform_urls": [],
+   "source_urls": [],
+   "confidence": "中（粉丝考古站整理，未逐条联网核证）",
+   "note": "原唱:黄霄雲 (等)；唱片公司:；EXO出道六周年应援曲；[音源] https://www.bilibili.com/video/BV1F",
+   "sources": [
+    {
+     "kind": "fansite",
+     "sheet": "01_歌曲"
+    }
+   ],
+   "intro": "EXO出道六周年应援曲"
+  },
+  {
+   "title": "春之舞",
+   "type": "-",
+   "album": "",
+   "date": "2018-07-17",
+   "lyricist": "顾丽",
+   "composer": "胡祉璇",
+   "arranger": "赵小翔",
+   "her_composition": false,
+   "platform_urls": [],
+   "source_urls": [],
+   "confidence": "中（粉丝考古站整理，未逐条联网核证）",
+   "note": "原唱:黄霄雲/奇煜；唱片公司:独立发行；2018年首都大学生心理健康节“吾•爱•舞：共舞心健康”活动主题曲",
+   "sources": [
+    {
+     "kind": "fansite",
+     "sheet": "01_歌曲"
+    }
+   ],
+   "intro": "2018年首都大学生心理健康节“吾•爱•舞：共舞心健康”活动主题曲"
+  },
+  {
+   "title": "九张机",
+   "type": "-",
+   "album": "",
+   "date": "2018-07-17",
+   "lyricist": "张富贵",
+   "composer": "周琦",
+   "arranger": "周琦",
+   "her_composition": false,
+   "platform_urls": [],
+   "source_urls": [],
+   "confidence": "中（粉丝考古站整理，未逐条联网核证）",
+   "note": "原唱:叶炫清；唱片公司:",
+   "sources": [
+    {
+     "kind": "fansite",
+     "sheet": "01_歌曲"
+    }
+   ],
+   "intro": ""
+  },
+  {
+   "title": "可能",
+   "type": "-",
+   "album": "",
+   "date": "2018-08-22",
+   "lyricist": "施牧辰",
+   "composer": "施牧辰",
+   "arranger": "",
+   "her_composition": false,
+   "platform_urls": [],
+   "source_urls": [],
+   "confidence": "中（粉丝考古站整理，未逐条联网核证）",
+   "note": "原唱:黄霄雲；唱片公司:北京五洲联盟影业传媒；电影《请把生命交给我》插曲",
+   "sources": [
+    {
+     "kind": "fansite",
+     "sheet": "01_歌曲"
+    }
+   ],
+   "intro": "电影《请把生命交给我》插曲"
+  },
+  {
+   "title": "爱无痕",
+   "type": "-",
+   "album": "",
+   "date": "2019-XX-XX",
+   "lyricist": "夏雪",
+   "composer": "黄霄雲",
+   "arranger": "",
+   "her_composition": true,
+   "platform_urls": [],
+   "source_urls": [],
+   "confidence": "中（粉丝考古站整理，未逐条联网核证）",
+   "note": "原唱:黄霄雲；唱片公司:；公安题材电影《爱无痕》主题曲",
+   "sources": [
+    {
+     "kind": "fansite",
+     "sheet": "01_歌曲"
+    }
+   ],
+   "intro": "公安题材电影《爱无痕》主题曲"
+  },
+  {
+   "title": "七日生",
+   "type": "-",
+   "album": "",
+   "date": "2019-07-10",
+   "lyricist": "刘妄才",
+   "composer": "吴雨润",
+   "arranger": "吴雨润",
+   "her_composition": false,
+   "platform_urls": [],
+   "source_urls": [],
+   "confidence": "中（粉丝考古站整理，未逐条联网核证）",
+   "note": "原唱:黄霄雲；唱片公司:夜微澜工作室；广播剧《七日生》主题曲",
+   "sources": [
+    {
+     "kind": "fansite",
+     "sheet": "01_歌曲"
+    }
+   ],
+   "intro": "广播剧《七日生》主题曲"
+  },
+  {
+   "title": "红军的赤脚",
+   "type": "-",
+   "album": "",
+   "date": "2019-08-25",
+   "lyricist": "蔡若虹",
+   "composer": "裴誉茹",
+   "arranger": "毕春李",
+   "her_composition": false,
+   "platform_urls": [],
+   "source_urls": [],
+   "confidence": "中（粉丝考古站整理，未逐条联网核证）",
+   "note": "原唱:黄霄雲；唱片公司:独立发行；纪念中国人民解放军建军92周年",
+   "sources": [
+    {
+     "kind": "fansite",
+     "sheet": "01_歌曲"
+    }
+   ],
+   "intro": "纪念中国人民解放军建军92周年"
+  },
+  {
+   "title": "没了我你依然拥有太阳demo",
+   "type": "-",
+   "album": "",
+   "date": "2019-11-10",
+   "lyricist": "施牧辰",
+   "composer": "施牧辰",
+   "arranger": "黄霄雲",
+   "her_composition": false,
+   "platform_urls": [],
+   "source_urls": [],
+   "confidence": "中（粉丝考古站整理，未逐条联网核证）",
+   "note": "原唱:黄霄雲；唱片公司:独立发行",
+   "sources": [
+    {
+     "kind": "fansite",
+     "sheet": "01_歌曲"
+    }
+   ],
+   "intro": ""
+  },
+  {
+   "title": "世界的唯一",
+   "type": "单曲",
+   "album": "",
+   "date": "2019-12-31",
+   "lyricist": "周典奥/冯任笑 (rap部分) /雪碧说唱 (rap部分)",
+   "composer": "周典奥",
+   "arranger": "火力说唱/张文圆AUX",
+   "her_composition": false,
+   "platform_urls": [],
+   "source_urls": [],
+   "confidence": "中（粉丝考古站整理，未逐条联网核证）",
+   "note": "原唱:黄霄雲 (等)；唱片公司:看见文娱·音乐中心；环保公益歌曲",
+   "sources": [
+    {
+     "kind": "fansite",
+     "sheet": "01_歌曲"
+    }
+   ],
+   "intro": "环保公益歌曲"
+  },
+  {
+   "title": "楚行者",
+   "type": "单曲",
+   "album": "",
+   "date": "2020-02-02",
+   "lyricist": "向涵",
+   "composer": "姜胜楠",
+   "arranger": "姜胜楠",
+   "her_composition": false,
+   "platform_urls": [],
+   "source_urls": [],
+   "confidence": "中（粉丝考古站整理，未逐条联网核证）",
+   "note": "原唱:黄霄雲 (等)；唱片公司:；由新声学员演唱，一起为武汉加油",
+   "sources": [
+    {
+     "kind": "fansite",
+     "sheet": "01_歌曲"
+    }
+   ],
+   "intro": "由新声学员演唱，一起为武汉加油"
+  },
+  {
+   "title": "世界���你醒来",
+   "type": "单曲",
+   "album": "",
+   "date": "2020-02-12",
+   "lyricist": "鲍毅",
+   "composer": "刘志宏",
+   "arranger": "刘志宏",
+   "her_composition": false,
+   "platform_urls": [],
+   "source_urls": [],
+   "confidence": "中（粉丝考古站整理，未逐条联网核证）",
+   "note": "原唱:黄霄雲 (等)；唱片公司:",
+   "sources": [
+    {
+     "kind": "fansite",
+     "sheet": "01_歌曲"
+    }
+   ],
+   "intro": ""
+  },
+  {
+   "title": "城市之光",
+   "type": "单曲",
+   "album": "",
+   "date": "2020-02-29",
+   "lyricist": "李健",
+   "composer": "李健",
+   "arranger": "",
+   "her_composition": false,
+   "platform_urls": [],
+   "source_urls": [],
+   "confidence": "中（粉丝考古站整理，未逐条联网核证）",
+   "note": "原唱:李健；唱片公司:；中央音乐学院声乐歌剧系17级本科班为武汉加油",
+   "sources": [
+    {
+     "kind": "fansite",
+     "sheet": "01_歌曲"
+    }
+   ],
+   "intro": "中央音乐学院声乐歌剧系17级本科班为武汉加油"
+  },
+  {
+   "title": "坚信爱会赢",
+   "type": "单曲",
+   "album": "",
+   "date": "2020-03-06",
+   "lyricist": "梁芒",
+   "composer": "舒楠",
+   "arranger": "",
+   "her_composition": false,
+   "platform_urls": [],
+   "source_urls": [],
+   "confidence": "中（粉丝考古站整理，未逐条联网核证）",
+   "note": "原唱:黄霄雲 (等)；唱片公司:；文艺界抗击疫情主题MV《歌手》版",
+   "sources": [
+    {
+     "kind": "fansite",
+     "sheet": "01_歌曲"
+    }
+   ],
+   "intro": "文艺界抗击疫情主题MV《歌手》版"
+  },
+  {
+   "title": "家在仁怀",
+   "type": "单曲",
+   "album": "",
+   "date": "2020-06-03",
+   "lyricist": "",
+   "composer": "",
+   "arranger": "",
+   "her_composition": false,
+   "platform_urls": [],
+   "source_urls": [],
+   "confidence": "中（粉丝考古站整理，未逐条联网核证）",
+   "note": "原唱:黄霄雲/吴非华；唱片公司:；酒都仁怀创文宣传曲",
+   "sources": [
+    {
+     "kind": "fansite",
+     "sheet": "01_歌曲"
+    }
+   ],
+   "intro": "酒都仁怀创文宣传曲"
+  },
+  {
+   "title": "你懂的思念���",
+   "type": "-",
+   "album": "",
+   "date": "2021-05-14",
+   "lyricist": "张汇泉",
+   "composer": "闫骁男",
+   "arranger": "姚瀚霄",
+   "her_composition": false,
+   "platform_urls": [],
+   "source_urls": [],
+   "confidence": "中（粉丝考古站整理，未逐条联网核证）",
+   "note": "原唱:黄霄雲；唱片公司:嘉尤音乐；电视剧《风暴舞》主题曲",
+   "sources": [
+    {
+     "kind": "fansite",
+     "sheet": "01_歌曲"
+    }
+   ],
+   "intro": "电视剧《风暴舞》主题曲"
+  },
+  {
+   "title": "星辰大海(建党百年主题音乐)",
+   "type": "-",
+   "album": "",
+   "date": "2021-05-30",
+   "lyricist": "罗高丞",
+   "composer": "瞿子千/刘涛",
+   "arranger": "",
+   "her_composition": false,
+   "platform_urls": [],
+   "source_urls": [],
+   "confidence": "中（粉丝考古站整理，未逐条联网核证）",
+   "note": "原唱:黄霄雲；唱片公司:好乐无荒；“人民日报”联袂“好乐无荒”，献礼建党百年主题曲",
+   "sources": [
+    {
+     "kind": "fansite",
+     "sheet": "01_歌曲"
+    }
+   ],
+   "intro": "“人民日报”联袂“好乐无荒”，献礼建党百年主题曲"
+  },
+  {
+   "title": "那些我偷偷想你的时候demo",
+   "type": "-",
+   "album": "",
+   "date": "2021-06-03",
+   "lyricist": "徐明哲",
+   "composer": "徐明哲/黄霄雲",
+   "arranger": "徐明哲",
+   "her_composition": true,
+   "platform_urls": [],
+   "source_urls": [],
+   "confidence": "中（粉丝考古站整理，未逐条联网核证）",
+   "note": "原唱:黄霄雲；唱片公司:独立发行",
+   "sources": [
+    {
+     "kind": "fansite",
+     "sheet": "01_歌曲"
+    }
+   ],
+   "intro": ""
+  },
+  {
+   "title": "我想对你说",
+   "type": "单曲",
+   "album": "",
+   "date": "2021-07-02",
+   "lyricist": "李安东",
+   "composer": "常平",
+   "arranger": "周佼佼",
+   "her_composition": false,
+   "platform_urls": [],
+   "source_urls": [],
+   "confidence": "中（粉丝考古站整理，未逐条联网核证）",
+   "note": "原唱:黄霄雲/张超；唱片公司:；百集大型节目《旗帜·中国青年说》主题歌",
+   "sources": [
+    {
+     "kind": "fansite",
+     "sheet": "01_歌曲"
+    }
+   ],
+   "intro": "百集大型节目《旗帜·中国青年说》主题歌"
+  },
+  {
+   "title": "Wish You Were Here",
+   "type": "-",
+   "album": "",
+   "date": "2021-08-27",
+   "lyricist": "Sarah Solly Solovay/Jesse Finkelstein/Willim/Ruben den Boer/Victor Pool",
+   "composer": "Sarah Solly Solovay/Jesse Finkelstein/Willim/Ruben den Boer/Victor Pool",
+   "arranger": "-",
+   "her_composition": false,
+   "platform_urls": [],
+   "source_urls": [],
+   "confidence": "中（粉丝考古站整理，未逐条联网核证）",
+   "note": "原唱:Vicetone/WILLIM缪维霖/黄霄雲；唱片公司:LIQUID STATE LIMITED",
+   "sources": [
+    {
+     "kind": "fansite",
+     "sheet": "01_歌曲"
+    }
+   ],
+   "intro": ""
+  },
+  {
+   "title": "爱自飞翔",
+   "type": "-",
+   "album": "",
+   "date": "2022-09-12",
+   "lyricist": "鲍毅",
+   "composer": "夏源",
+   "arranger": "孙维峰",
+   "her_composition": false,
+   "platform_urls": [],
+   "source_urls": [],
+   "confidence": "中（粉丝考古站整理，未逐条联网核证）",
+   "note": "原唱:黄霄雲/平安；唱片公司:梦响强音；赞颂疫情复苏后上海众人主题曲",
+   "sources": [
+    {
+     "kind": "fansite",
+     "sheet": "01_歌曲"
+    }
+   ],
+   "intro": "赞颂疫情复苏后上海众人主题曲"
+  },
+  {
+   "title": "I'll Carry On",
+   "type": "-",
+   "album": "",
+   "date": "2022-10-10",
+   "lyricist": "毕晓歆/咦森林",
+   "composer": "毕晓歆",
+   "arranger": "Terence Teo",
+   "her_composition": false,
+   "platform_urls": [],
+   "source_urls": [],
+   "confidence": "中（粉丝考古站整理，未逐条联网核证）",
+   "note": "原唱:黄霄雲/希林娜依·高；唱片公司:梦响强音；《中国好声音》十年纪念曲",
+   "sources": [
+    {
+     "kind": "fansite",
+     "sheet": "01_歌曲"
+    }
+   ],
+   "intro": "《中国好声音》十年纪念曲"
+  },
+  {
+   "title": "红包来了",
+   "type": "-",
+   "album": "",
+   "date": "2023-01-17",
+   "lyricist": "毕晓歆",
+   "composer": "毕晓歆",
+   "arranger": "徐肖",
+   "her_composition": false,
+   "platform_urls": [],
+   "source_urls": [],
+   "confidence": "中（粉丝考古站整理，未逐条联网核证）",
+   "note": "原唱:黄霄雲 (等)；唱片公司:梦响强音；2023梦响强音拜年曲",
+   "sources": [
+    {
+     "kind": "fansite",
+     "sheet": "01_歌曲"
+    }
+   ],
+   "intro": "2023梦响强音拜年曲"
+  },
+  {
+   "title": "绿水青山",
+   "type": "-",
+   "album": "",
+   "date": "2023-01-21",
+   "lyricist": "段思思",
+   "composer": "谭旋",
+   "arranger": "韦国赟",
+   "her_composition": false,
+   "platform_urls": [],
+   "source_urls": [],
+   "confidence": "中（粉丝考古站整理，未逐条联网核证）",
+   "note": "原唱:黄霄雲/宋轶/单依纯；唱片公司:上海希瓜音乐；2023春晚歌曲",
+   "sources": [
+    {
+     "kind": "fansite",
+     "sheet": "01_歌曲"
+    }
+   ],
+   "intro": "2023春晚歌曲"
+  },
+  {
+   "title": "以我之躯 (吟唱版)",
+   "type": "-",
+   "album": "",
+   "date": "2023-04-11",
+   "lyricist": "-",
+   "composer": "关大洲",
+   "arranger": "关大洲",
+   "her_composition": false,
+   "platform_urls": [],
+   "source_urls": [],
+   "confidence": "中（粉丝考古站整理，未逐条联网核证）",
+   "note": "原唱:黄霄雲；唱片公司:爱嘻音乐；电视剧《长月烬明》插曲",
+   "sources": [
+    {
+     "kind": "fansite",
+     "sheet": "01_歌曲"
+    }
+   ],
+   "intro": "电视剧《长月烬明》插曲"
+  },
+  {
+   "title": "跃入星光 (Into the Light)",
+   "type": "-",
+   "album": "",
+   "date": "2023-06-10",
+   "lyricist": "Saya/Jinny/冉亦/炎延/袁天野",
+   "composer": "정영걸(Jung Younggul)/여하경(Yeo haku)/최승혜(Choi Seunghye)",
+   "arranger": "정영걸(Jung Younggul)",
+   "her_composition": false,
+   "platform_urls": [],
+   "source_urls": [],
+   "confidence": "中（粉丝考古站整理，未逐条联网核证）",
+   "note": "原唱:黄霄雲；唱片公司:；游戏DNF新职业弓箭手中文主题曲",
+   "sources": [
+    {
+     "kind": "fansite",
+     "sheet": "01_歌曲"
+    }
+   ],
+   "intro": "游戏DNF新职业弓箭手中文主题曲"
+  },
+  {
+   "title": "伙伴 (Partner)",
+   "type": "-",
+   "album": "",
+   "date": "2023-06-16",
+   "lyricist": "画棠/邓舒月",
+   "composer": "邓舒月",
+   "arranger": "周富坚",
+   "her_composition": false,
+   "platform_urls": [],
+   "source_urls": [],
+   "confidence": "中（粉丝考古站整理，未逐条联网核证）",
+   "note": "原唱:黄霄雲；唱片公司:；游戏DNF新职业弓箭手推广曲",
+   "sources": [
+    {
+     "kind": "fansite",
+     "sheet": "01_歌曲"
+    }
+   ],
+   "intro": "游戏DNF新职业弓箭手推广曲"
+  },
+  {
+   "title": "心路",
+   "type": "-",
+   "album": "",
+   "date": "2023-08-17",
+   "lyricist": "Messa",
+   "composer": "Alan Walker/Øyvind Sauvik/Marcus Arnbekk/Fredrik Borch Olsen/Gunnar Greve/Jesper Borgen/Magnus Clausen/Tommy LaVerdi",
+   "arranger": "",
+   "her_composition": false,
+   "platform_urls": [],
+   "source_urls": [],
+   "confidence": "中（粉丝考古站整理，未逐条联网核证）",
+   "note": "原唱:Alan Walker/黄霄雲；唱片公司:索尼音乐；《Not You》中文版",
+   "sources": [
+    {
+     "kind": "fansite",
+     "sheet": "01_歌曲"
+    }
+   ],
+   "intro": "《Not You》中文版"
+  },
+  {
+   "title": "亚洲之光",
+   "type": "单曲",
+   "album": "",
+   "date": "2023-09-23",
+   "lyricist": "尹相涛",
+   "composer": "印倩文",
+   "arranger": "厉志腾",
+   "her_composition": false,
+   "platform_urls": [],
+   "source_urls": [],
+   "confidence": "中（粉丝考古站整理，未逐条联网核证）",
+   "note": "原唱:黄霄雲/王凯；唱片公司:；杭州亚运会推广歌曲",
+   "sources": [
+    {
+     "kind": "fansite",
+     "sheet": "01_歌曲"
+    }
+   ],
+   "intro": "杭州亚运会推广歌曲"
+  },
+  {
+   "title": "青春遇见",
+   "type": "-",
+   "album": "",
+   "date": "2023-10-06",
+   "lyricist": "东西",
+   "composer": "舒楠",
+   "arranger": "",
+   "her_composition": false,
+   "platform_urls": [],
+   "source_urls": [],
+   "confidence": "中（粉丝考古站整理，未逐条联网核证）",
+   "note": "原唱:黄霄雲/红狼白云；唱片公司:捕梦文化；中国第1届学生运动会主题曲",
+   "sources": [
+    {
+     "kind": "fansite",
+     "sheet": "01_歌曲"
+    }
+   ],
+   "intro": "中国第1届学生运动会主题曲"
+  },
+  {
+   "title": "真的爱你",
+   "type": "-",
+   "album": "",
+   "date": "2023-11-30",
+   "lyricist": "小美",
+   "composer": "黄家驹",
+   "arranger": "宋扬",
+   "her_composition": false,
+   "platform_urls": [],
+   "source_urls": [],
+   "confidence": "中（粉丝考古站整理，未逐条联网核证）",
+   "note": "原唱:BEYOND；唱片公司:索尼音乐；青春重置计划之BEYOND 40",
+   "sources": [
+    {
+     "kind": "fansite",
+     "sheet": "01_歌曲"
+    }
+   ],
+   "intro": "青春重置计划之BEYOND 40"
+  },
+  {
+   "title": "���逆着光勇敢",
+   "type": "-",
+   "album": "",
+   "date": "2024-01-17",
+   "lyricist": "Linda/阿沁/VANCY/星守",
+   "composer": "阿沁/VANCY/罗杨云子",
+   "arranger": "李清扬/伊特洛/阿沁",
+   "her_composition": false,
+   "platform_urls": [],
+   "source_urls": [],
+   "confidence": "中（粉丝考古站整理，未逐条联网核证）",
+   "note": "原唱:黄霄雲；唱片公司:索尼音乐；DNF动画《破界少女》动画片尾曲",
+   "sources": [
+    {
+     "kind": "fansite",
+     "sheet": "01_歌曲"
+    }
+   ],
+   "intro": "DNF动画《破界少女》动画片尾曲"
+  },
+  {
+   "title": "梦想之路",
+   "type": "-",
+   "album": "",
+   "date": "2024-05-28",
+   "lyricist": "李思芸/陶天然/傅勐",
+   "composer": "邓强中/杨若晨",
+   "arranger": "邓强中/罗成志",
+   "her_composition": false,
+   "platform_urls": [],
+   "source_urls": [],
+   "confidence": "中（粉丝考古站整理，未逐条联网核证）",
+   "note": "原唱:黄霄雲；唱片公司:腾讯音乐；捷豹路虎“梦想基金十周年”",
+   "sources": [
+    {
+     "kind": "fansite",
+     "sheet": "01_歌曲"
+    }
+   ],
+   "intro": "捷豹路虎“梦想基金十周年”"
+  },
+  {
+   "title": "花说",
+   "type": "-",
+   "album": "",
+   "date": "2024-07-05",
+   "lyricist": "烟十八/何施瑶",
+   "composer": "孙长磊_Sun",
+   "arranger": "季志豪",
+   "her_composition": false,
+   "platform_urls": [],
+   "source_urls": [],
+   "confidence": "中（粉丝考古站整理，未逐条联网核证）",
+   "note": "原唱:黄霄雲；唱片公司:讯飞音乐",
+   "sources": [
+    {
+     "kind": "fansite",
+     "sheet": "01_歌曲"
+    }
+   ],
+   "intro": ""
+  },
+  {
+   "title": "没语季节",
+   "type": "没语季节",
+   "album": "没语季节",
+   "date": "2024-07-20",
+   "lyricist": "易家扬",
+   "composer": "黄霄雲",
+   "arranger": "彭轩/黄霄雲/沈力",
+   "her_composition": true,
+   "platform_urls": [],
+   "source_urls": [],
+   "confidence": "中（粉丝考古站整理，未逐条联网核证）",
+   "note": "原唱:黄霄雲；唱片公司:华纳唱片；个人第1张专辑《没语季节》同名首发主打曲",
+   "sources": [
+    {
+     "kind": "fansite",
+     "sheet": "01_歌曲"
+    }
+   ],
+   "intro": "个人第1张专辑《没语季节》同名首发主打曲"
+  },
+  {
+   "title": "何须借光 你就是光",
+   "type": "-",
+   "album": "",
+   "date": "2024-07-26",
+   "lyricist": "徐大耳朵/胡静宜",
+   "composer": "胡静宜/徐大耳朵",
+   "arranger": "彭轩",
+   "her_composition": false,
+   "platform_urls": [],
+   "source_urls": [],
+   "confidence": "中（粉丝考古站整理，未逐条联网核证）",
+   "note": "原唱:黄霄雲；唱片公司:-；2024奥运燃梦曲",
+   "sources": [
+    {
+     "kind": "fansite",
+     "sheet": "01_歌曲"
+    }
+   ],
+   "intro": "2024奥运燃梦曲"
+  },
+  {
+   "title": "玫瑰星云",
+   "type": "没语季节",
+   "album": "没语季节",
+   "date": "2024-07-31",
+   "lyricist": "林乔/午上",
+   "composer": "黄霄雲",
+   "arranger": "余威",
+   "her_composition": true,
+   "platform_urls": [],
+   "source_urls": [],
+   "confidence": "中（粉丝考古站整理，未逐条联网核证）",
+   "note": "原唱:黄霄雲；唱片公司:华纳唱片；个人第1张专辑《没语季节》主打曲",
+   "sources": [
+    {
+     "kind": "fansite",
+     "sheet": "01_歌曲"
+    }
+   ],
+   "intro": "个人第1张专辑《没语季节》主打曲"
+  },
+  {
+   "title": "盲选",
+   "type": "没语季节",
+   "album": "没语季节",
+   "date": "2024-08-09",
+   "lyricist": "小寒",
+   "composer": "黄霄雲",
+   "arranger": "黄霄雲",
+   "her_composition": true,
+   "platform_urls": [],
+   "source_urls": [],
+   "confidence": "中（粉丝考古站整理，未逐条联网核证）",
+   "note": "原唱:黄霄雲；唱片公司:华纳唱片；个人第1张专辑《没语季节》主打曲\n黄霄雲的第1首正式发行的独立编曲的歌曲",
+   "sources": [
+    {
+     "kind": "fansite",
+     "sheet": "01_歌曲"
+    }
+   ],
+   "intro": "个人第1张专辑《没语季节》主打曲\n黄霄雲的第1首正式发行的独立编曲的歌曲"
+  },
+  {
+   "title": "没了我你依然拥有太阳",
+   "type": "没语季节",
+   "album": "没语季节",
+   "date": "2024-08-16",
+   "lyricist": "黄霄雲/施牧辰",
+   "composer": "黄霄雲/施牧辰",
+   "arranger": "黄霄雲",
+   "her_composition": true,
+   "platform_urls": [],
+   "source_urls": [],
+   "confidence": "中（粉丝考古站整理，未逐条联网核证）",
+   "note": "原唱:黄霄雲；唱片公司:华纳唱片；个人第1张专辑《没语季节》超级主打曲",
+   "sources": [
+    {
+     "kind": "fansite",
+     "sheet": "01_歌曲"
+    }
+   ],
+   "intro": "个人第1张专辑《没语季节》超级主打曲"
+  },
+  {
+   "title": "小云",
+   "type": "没语季节",
+   "album": "没语季节",
+   "date": "2024-09-10",
+   "lyricist": "临渡",
+   "composer": "黄霄雲",
+   "arranger": "李清扬/魏路遥",
+   "her_composition": true,
+   "platform_urls": [],
+   "source_urls": [],
+   "confidence": "中（粉丝考古站整理，未逐条联网核证）",
+   "note": "原唱:黄霄雲；唱片公司:华纳唱片；个人第1张专辑《没语季节》收录曲",
+   "sources": [
+    {
+     "kind": "fansite",
+     "sheet": "01_歌曲"
+    }
+   ],
+   "intro": "个人第1张专辑《没语季节》收录曲"
+  },
+  {
+   "title": "回音如果",
+   "type": "没语季节",
+   "album": "没语季节",
+   "date": "2024-09-19",
+   "lyricist": "易家扬",
+   "composer": "黄霄雲",
+   "arranger": "王义雄/黄霄雲",
+   "her_composition": true,
+   "platform_urls": [],
+   "source_urls": [],
+   "confidence": "中（粉丝考古站整理，未逐条联网核证）",
+   "note": "原唱:黄霄雲；唱片公司:华纳唱片；个人第1张专辑《没语季节》收录曲",
+   "sources": [
+    {
+     "kind": "fansite",
+     "sheet": "01_歌曲"
+    }
+   ],
+   "intro": "个人第1张专辑《没语季节》收录曲"
+  },
+  {
+   "title": "朝阳路上",
+   "type": "-",
+   "album": "",
+   "date": "2024-09-20",
+   "lyricist": "阎拓时",
+   "composer": "季洪泉",
+   "arranger": "王翔",
+   "her_composition": false,
+   "platform_urls": [],
+   "source_urls": [],
+   "confidence": "中（粉丝考古站整理，未逐条联网核证）",
+   "note": "原唱:黄霄雲；唱片公司:-；中国音乐学院60周年校庆",
+   "sources": [
+    {
+     "kind": "fansite",
+     "sheet": "01_歌曲"
+    }
+   ],
+   "intro": "中国音乐学院60周年校庆"
+  },
+  {
+   "title": "弦上生花",
+   "type": "没语季节",
+   "album": "没语季节",
+   "date": "2024-09-27",
+   "lyricist": "聿生",
+   "composer": "黄霄雲",
+   "arranger": "Terence Teo",
+   "her_composition": true,
+   "platform_urls": [],
+   "source_urls": [],
+   "confidence": "中（粉丝考古站整理，未逐条联网核证）",
+   "note": "原唱:黄霄雲；唱片公司:华纳唱片；个人第1张专辑《没语季节》收录曲",
+   "sources": [
+    {
+     "kind": "fansite",
+     "sheet": "01_歌曲"
+    }
+   ],
+   "intro": "个人第1张专辑《没语季节》收录曲"
+  },
+  {
+   "title": "说谎动物",
+   "type": "没语季节",
+   "album": "没语季节",
+   "date": "2024-10-15",
+   "lyricist": "米果",
+   "composer": "黄霄雲",
+   "arranger": "余威",
+   "her_composition": true,
+   "platform_urls": [],
+   "source_urls": [],
+   "confidence": "中（粉丝考古站整理，未逐条联网核证）",
+   "note": "原唱:黄霄雲；唱片公司:华纳唱片；个人第1张专辑《没语季节》收录曲",
+   "sources": [
+    {
+     "kind": "fansite",
+     "sheet": "01_歌曲"
+    }
+   ],
+   "intro": "个人第1张专辑《没语季节》收录曲"
+  },
+  {
+   "title": "然后呢，最后呢",
+   "type": "没语季节",
+   "album": "没语季节",
+   "date": "2024-10-29",
+   "lyricist": "黄霄雲/施牧辰",
+   "composer": "黄霄雲",
+   "arranger": "彭轩/黄霄雲/沈力",
+   "her_composition": true,
+   "platform_urls": [],
+   "source_urls": [],
+   "confidence": "中（粉丝考古站整理，未逐条联网核证）",
+   "note": "原唱:黄霄雲；唱片公司:华纳唱片；个人第1张专辑《没语季节》收录曲",
+   "sources": [
+    {
+     "kind": "fansite",
+     "sheet": "01_歌曲"
+    }
+   ],
+   "intro": "个人第1张专辑《没语季节》收录曲"
+  },
+  {
+   "title": "觉醒时代",
+   "type": "没语季节",
+   "album": "没语季节",
+   "date": "2024-11-15",
+   "lyricist": "黄霄雲",
+   "composer": "黄霄雲",
+   "arranger": "付思超",
+   "her_composition": true,
+   "platform_urls": [],
+   "source_urls": [],
+   "confidence": "中（粉丝考古站整理，未逐条联网核证）",
+   "note": "原唱:黄霄雲；唱片公司:华纳唱片；个人第1张专辑《没语季节》收录曲",
+   "sources": [
+    {
+     "kind": "fansite",
+     "sheet": "01_歌曲"
+    }
+   ],
+   "intro": "个人第1张专辑《没语季节》收录曲"
+  },
+  {
+   "title": "花开中国",
+   "type": "-",
+   "album": "",
+   "date": "2025-03-08",
+   "lyricist": "梁芒",
+   "composer": "舒楠",
+   "arranger": "",
+   "her_composition": false,
+   "platform_urls": [],
+   "source_urls": [],
+   "confidence": "中（粉丝考古站整理，未逐条联网核证）",
+   "note": "原唱:黄霄雲 (等)；唱片公司:北京时代强音；妇女节主题歌曲",
+   "sources": [
+    {
+     "kind": "fansite",
+     "sheet": "01_歌曲"
+    }
+   ],
+   "intro": "妇女节主题歌曲"
+  },
+  {
+   "title": "你在搞笑吗",
+   "type": "-",
+   "album": "",
+   "date": "2025-03-08",
+   "lyricist": "黄霄雲",
+   "composer": "黄霄雲",
+   "arranger": "黄霄雲",
+   "her_composition": true,
+   "platform_urls": [],
+   "source_urls": [],
+   "confidence": "中（粉丝考古站整理，未逐条联网核证）",
+   "note": "原唱:黄霄雲；唱片公司:独立发行",
+   "sources": [
+    {
+     "kind": "fansite",
+     "sheet": "01_歌曲"
+    }
+   ],
+   "intro": ""
+  },
+  {
+   "title": "烟火里的尘埃",
+   "type": "-",
+   "album": "",
+   "date": "2025-03-11",
+   "lyricist": "林夕",
+   "composer": "西楼",
+   "arranger": "彭轩/黄霄雲",
+   "her_composition": false,
+   "platform_urls": [],
+   "source_urls": [],
+   "confidence": "中（粉丝考古站整理，未逐条联网核证）",
+   "note": "原唱:华晨宇；唱片公司:华纳唱片",
+   "sources": [
+    {
+     "kind": "fansite",
+     "sheet": "01_歌曲"
+    }
+   ],
+   "intro": ""
+  },
+  {
+   "title": "四点的海棠花未眠",
+   "type": "-",
+   "album": "",
+   "date": "2025-06-09",
+   "lyricist": "农文鑫",
+   "composer": "赵誉乔",
+   "arranger": "",
+   "her_composition": false,
+   "platform_urls": [],
+   "source_urls": [],
+   "confidence": "中（粉丝考古站整理，未逐条联网核证）",
+   "note": "原唱:渡\n(见备注)；唱片公司:领风文化/匠心音乐；《四点的海棠花未眠》女版；男版原唱是渡；黄霄雲版歌曲发布时，发行单位标注了女版原唱，但后来发行单位跑路，所",
+   "sources": [
+    {
+     "kind": "fansite",
+     "sheet": "01_歌曲"
+    }
+   ],
+   "intro": "《四点的海棠花未眠》女版"
+  },
+  {
+   "title": "长明",
+   "type": "-",
+   "album": "",
+   "date": "2025-06-15",
+   "lyricist": "占逸君",
+   "composer": "阿书/Wenasa黄嘉雯",
+   "arranger": "Juno Heo/刘鑫磊",
+   "her_composition": false,
+   "platform_urls": [],
+   "source_urls": [],
+   "confidence": "中（粉丝考古站整理，未逐条联网核证）",
+   "note": "原唱:黄霄雲；唱片公司:；父亲节主题歌曲",
+   "sources": [
+    {
+     "kind": "fansite",
+     "sheet": "01_歌曲"
+    }
+   ],
+   "intro": "父亲节主题歌曲"
+  },
+  {
+   "title": "山河",
+   "type": "-",
+   "album": "",
+   "date": "2025-08-31",
+   "lyricist": "温莨",
+   "composer": "瞿子千",
+   "arranger": "瞿子千",
+   "her_composition": false,
+   "platform_urls": [],
+   "source_urls": [],
+   "confidence": "中（粉丝考古站整理，未逐条联网核证）",
+   "note": "原唱:黄霄雲；唱片公司:北京喵米音乐传媒\n抖音音乐；纪念抗战胜利80周年青春传承曲",
+   "sources": [
+    {
+     "kind": "fansite",
+     "sheet": "01_歌曲"
+    }
+   ],
+   "intro": "纪念抗战胜利80周年青春传承曲"
+  },
+  {
+   "title": "麦穗上的光",
+   "type": "-",
+   "album": "",
+   "date": "2025-09-12",
+   "lyricist": "潘绍麟/卢文韬",
+   "composer": "卢文韬",
+   "arranger": "卢文韬",
+   "her_composition": false,
+   "platform_urls": [],
+   "source_urls": [],
+   "confidence": "中（粉丝考古站整理，未逐条联网核证）",
+   "note": "原唱:黄霄雲；唱片公司:嘉尤音乐；《灼灼韶华》影视剧片尾曲",
+   "sources": [
+    {
+     "kind": "fansite",
+     "sheet": "01_歌曲"
+    }
+   ],
+   "intro": "《灼灼韶华》影视剧片尾曲"
+  },
+  {
+   "title": "淬羽风华",
+   "type": "-",
+   "album": "",
+   "date": "2026-02-04",
+   "lyricist": "陈可心",
+   "composer": "李方睿",
+   "arranger": "刘苏毅",
+   "her_composition": false,
+   "platform_urls": [],
+   "source_urls": [],
+   "confidence": "中（粉丝考古站整理，未逐条联网核证）",
+   "note": "原唱:黄霄雲；唱片公司:韶愔音乐；网剧《成何体统》涅槃重生曲",
+   "sources": [
+    {
+     "kind": "fansite",
+     "sheet": "01_歌曲"
+    }
+   ],
+   "intro": "网剧《成何体统》涅槃重生曲"
+  },
+  {
+   "title": "爱如蝉翼",
+   "type": "-",
+   "album": "",
+   "date": "2026-03-05",
+   "lyricist": "姚若龙",
+   "composer": "黄霄雲",
+   "arranger": "黄霄雲/褚立东",
+   "her_composition": true,
+   "platform_urls": [],
+   "source_urls": [],
+   "confidence": "中（粉丝考古站整理，未逐条联网核证）",
+   "note": "原唱:黄霄雲；唱片公司:造梦嘉音乐；影视剧《玫瑰丛生》主题推广曲",
+   "sources": [
+    {
+     "kind": "fansite",
+     "sheet": "01_歌曲"
+    }
+   ],
+   "intro": "影视剧《玫瑰丛生》主题推广曲"
+  },
+  {
+   "title": "亲爱的你，好久不见",
+   "type": "-",
+   "album": "",
+   "date": "2026-06-12",
+   "lyricist": "温莨",
+   "composer": "瞿子千",
+   "arranger": "李亦楠",
+   "her_composition": false,
+   "platform_urls": [],
+   "source_urls": [],
+   "confidence": "中（粉丝考古站整理，未逐条联网核证）",
+   "note": "原唱:黄霄雲 (等)；唱片公司:浙江卫视；《天赐的声音第七季》综艺主题曲；改编自任素汐《亲爱的你啊》",
+   "sources": [
+    {
+     "kind": "fansite",
+     "sheet": "01_歌曲"
+    }
+   ],
+   "intro": "《天赐的声音第七季》综艺主题曲"
+  },
+  {
+   "title": "侧脸",
+   "type": "-",
+   "album": "",
+   "date": "2026-09-10",
+   "lyricist": "宜宝",
+   "composer": "脱景麟",
+   "arranger": "Roy Chen/冯冲",
+   "her_composition": false,
+   "platform_urls": [],
+   "source_urls": [],
+   "confidence": "中（粉丝考古站整理，未逐条联网核证）",
+   "note": "原唱:于果；唱片公司:百纳娱乐",
+   "sources": [
+    {
+     "kind": "fansite",
+     "sheet": "01_歌曲"
+    }
+   ],
+   "intro": ""
+  },
+  {
+   "title": "我们的爱 (眼泪啊永远不再哭泣)",
+   "type": "-",
+   "album": "",
+   "date": "2026-10-15",
+   "lyricist": "阿沁/陈建宁/詹雯婷/谢宥慧",
+   "composer": "阿沁/陈建宁/詹雯婷",
+   "arranger": "沈忱",
+   "her_composition": false,
+   "platform_urls": [],
+   "source_urls": [],
+   "confidence": "中（粉丝考古站整理，未逐条联网核证）",
+   "note": "原唱:F.I.R.飞儿乐团；唱片公司:Columbia Records China×地心引力",
+   "sources": [
+    {
+     "kind": "fansite",
+     "sheet": "01_歌曲"
+    }
+   ],
+   "intro": ""
   }
  ],
  "her_creation_index": {
